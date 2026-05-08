@@ -1,0 +1,64 @@
+{
+  "name": "@quantasyte/scanner",
+  "version": "0.1.1",
+  "description": "Post-quantum + weak-crypto scanner. Runs locally — your source code NEVER leaves your machine. No telemetry. No phone-home. Open-source (Apache 2.0).",
+  "type": "module",
+  "license": "Apache-2.0",
+  "bin": {
+    "quantasyte": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup src/cli.ts --format esm --target node18 --out-dir dist --shims --clean",
+    "dev": "tsx src/cli.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "post-quantum",
+    "cryptography",
+    "security",
+    "scanner",
+    "compliance",
+    "nist-ir-8547",
+    "dora",
+    "fda",
+    "fedramp",
+    "cli",
+    "offline",
+    "privacy-first",
+    "no-telemetry",
+    "air-gapped",
+    "open-source",
+    "apache-2.0"
+  ],
+  "author": "Quantasyte Technologies Inc.",
+  "homepage": "https://quantasyte.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mzon7/quantasyte-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mzon7/quantasyte-cli/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "pdfkit": "^0.15.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/pdfkit": "^0.13.4",
+    "tsup": "^8.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.6.3"
+  }
+}
